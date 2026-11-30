@@ -57,19 +57,19 @@ The original version shows the application before my capstone changes. The enhan
 
 I added administrator restrictions to control who can change trip information. This enhancement addressed the difference between being logged in and having permission to perform an action.
 
-[Read the full narrative](narratives/software-design.html)
+[Read the full narrative](narrative/software-design.html)
 
 ### Algorithms and Data Structures
 
 I added trip sorting with attention to equal values, invalid entries, and preserving the original list. This enhancement helped me connect algorithm decisions to the behavior users see on the page.
 
-[Read the full narrative](narratives/algorithms.html)
+[Read the full narrative](narrative/algorithms.html)
 
 ### Databases
 
 I changed price storage to whole cents and added support for trip queries by resort and departure date range. This work connected database design with the way the application stores, retrieves, and displays information.
 
-[Read the full narrative](narratives/databases.html)
+[Read the full narrative](narrative/databases.html)
 
 ## Enhancement Walkthrough
 
